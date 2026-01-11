@@ -1,6 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+<img width="1043" height="746" alt="image" src="https://github.com/user-attachments/assets/ec5c26d0-b518-44d5-8bd7-46a4f563ab2f" />
+
+<img width="152" height="243" alt="image" src="https://github.com/user-attachments/assets/8490a524-20bb-4f8f-9a56-100b24086b0c" />
+
 
 # Run and deploy your AI Studio app
 
